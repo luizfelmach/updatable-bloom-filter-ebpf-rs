@@ -1,0 +1,21 @@
+[package]
+name = "ubf-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+ubf-common = { path = "../ubf-common" }
+aya-ebpf = { workspace = true }
+aya-ebpf-bindings = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[lib]
+name = "ubf_ebpf"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ubf"
+path = "src/main.rs"
